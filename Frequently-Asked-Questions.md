@@ -83,9 +83,9 @@ This modified code block simply wraps the test in an AppMap API recording sessio
 ## I've read through the FAQ and still haven't answered my question
 Have you gone through:
 - [appmap-ruby README](https://github.com/applandinc/appmap-ruby)
-- [setup docs on app.land](https://app.land/setup/ruby_client)
+- [setup docs](https://appland.com/docs)
 
-and still haven't found an answer to your question? Then come join us on [Discord](https://discord.com/channels/766016904056930325/766379674435452948) and get help from the AppLand community!
+and still haven't found an answer to your question? Then come join us on [Slack](https://appland.com/slack) and get help from the AppLand community!
 
 
 
